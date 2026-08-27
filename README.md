@@ -67,8 +67,8 @@ resume-job-matcher/
 ### Step 1 — Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/resume-job-matcher.git
-cd resume-job-matcher
+git clone https://github.com/ayushgahanolia94/intelligent-resume-analyzer-job-matcher.git
+cd intelligent-resume-analyzer-job-matcher
 ```
 
 ### Step 2 — Create a virtual environment (recommended)
